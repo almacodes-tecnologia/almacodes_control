@@ -91,6 +91,30 @@
     ]
   }
 },
+        {
+  "id": "chrono",
+  "version_name": "1.0.0",
+  "version_code": 1,
+  "force_update": false,
+  "changelog": "Lanzamiento inicial.",
+  "urls": {
+    "apk": [
+      "https://github.com/almacodes-network/chrono/releases/latest/download/chrono.apk"
+    ],
+    "apk_externo": [
+      {
+        "nombre": "Itch.io",
+        "url": "https://almacodes.itch.io/chrono"
+      }
+    ],
+    "datos_base": [
+      "https://almacodes-tecnologia.github.io/chrono/assets"
+    ],
+    "imagenes_base": [
+      "https://almacodes-tecnologia.github.io/chrono/assets/images"
+    ]
+  }
+},
     {
       "id": "ecos_meteorologicos",
       "version_name": "1.0.2",
