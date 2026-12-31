@@ -6,7 +6,7 @@
       "version_name": "1.3.0",
       "version_code": 6,
       "force_update": false,
-      "changelog": "Nueva navegación de ciclistas, filtros por nacionalidad y época y mejoras generales de la aplicación.",
+      "changelog": "Nuevas secciones de crónicas, etapas y rivalidades. Hall of Fame actualizado.",
       "urls": {
         "apk": [
           "https://github.com/almacodes-network/ecos_del_ciclismo/releases/latest/download/ecos_del_ciclismo.apk"
